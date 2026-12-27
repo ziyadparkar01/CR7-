@@ -15,7 +15,7 @@ Premium 3D interactive biography site for Cristiano Ronaldo.
 - Responsive layout with mobile hamburger navigation
 
 ## To view
-Open index.html in any browser. Requires internet for GSAP CDN on first load.
+Open index.html in any \owser. Requires internet for GSAP CDN on first load.
 
 ## Files
 - index.html (14KB)
